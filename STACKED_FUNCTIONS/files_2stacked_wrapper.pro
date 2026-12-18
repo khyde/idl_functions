@@ -131,7 +131,7 @@
             'BTEMP': NPROD='bottomT'
             'RRS': BEGIN & NPROD='RRS' & OPRODS = 'RRS_'+['412', '443', '490', '510', '560', '665']  & MPROD='RRS' & END
             'CHLOR_A-CCI': BEGIN & NPROD='CHL' & END;& IF MAP_IN EQ '1KM' THEN NPROD='CHLOR_A-CCI' & END
-            'CHLOR_A-GSM': NPROD='CHL1'
+            'CHLOR_A-GSM': NPROD='CHL'
             'CHLOR_A-AV': NPROD='CHL1_AV'
             'KD_490': BEGIN & NPROD='KD490' & OPRODS = 'KD_490-ZHANG' & END
             'ADG': BEGIN & NPROD='IOP' &  OPRODS='ADG_'+['412', '443', '490', '510', '560', '665'] +'-QAA' & MPROD='ADG' & END
